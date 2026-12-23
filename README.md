@@ -30,3 +30,9 @@ I'm based in Shebin El Kom, Egypt, and I'm building my career in mechanical powe
 
 - 💼 LinkedIn: [linkedin.com/in/msoliman12](https://www.linkedin.com/in/msoliman12/)
 - 🔬 ResearchGate: [researchgate.net/profile/Mohamed-Shaheen-35](https://www.researchgate.net/profile/Mohamed-Shaheen-35)
+- 🐦 X: [x.com/msoliman_12](https://x.com/msoliman_12)
+- 📘 Facebook: [facebook.com/msoliman12eg](https://www.facebook.com/msoliman12eg)
+- 📸 Instagram: [instagram.com/msoliman_12](https://www.instagram.com/msoliman_12)
+
+
+
