@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mohamed Soliman 👋
 
-<!--
-**msoliman12/msoliman12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechanical Power Engineering Student at Menoufia University**
 
-Here are some ideas to get you started:
+I'm based in Shebin El Kom, Egypt, and I'm building my career in mechanical power engineering, with a focus on building services and energy systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🎓 Mechanical Power Engineering student at **Menoufia University**
+- 🏗️ **Engineers House MEP 2027**
+- 📍 Shebin El Kom, Egypt
+- 🌱 Currently deepening my knowledge of HVAC and MEP systems
+
+## Interests
+
+- Thermodynamics
+- Fluid Mechanics
+- HVAC / MEP
+- Heat Transfer
+- Energy Systems
+
+## Skills
+
+- Thermodynamics & Fluid Mechanics fundamentals
+- HVAC / MEP concepts and system understanding
+- Engineering analysis and problem solving
+- Technical documentation
+
+## Connect with me
+
+- 💼 LinkedIn: [linkedin.com/in/msoliman12](https://www.linkedin.com/in/msoliman12/)
